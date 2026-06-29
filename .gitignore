@@ -1,0 +1,217 @@
+# ======================================
+# NODE MODULES - همه حالت‌های ممکن
+# ======================================
+# دقت کنید: این خط پایین رو حذف کنید چون دیگه نیاز نیست!
+# node_modules/  ← این رو دیگه ننویسید
+
+# پوشه‌هایی که اسمشون node_modules هست (هر جا)
+*node_modules*/
+*node-modules*/
+**/node_modules/**
+**/node-modules/**
+
+# هر چیزی که شامل node و modules باشه (گسترده)
+**/*node*modules*/
+**/*node-modules*/
+**/node_modules*/
+**/node-modules*/
+
+# ======================================
+# DEPENDENCIES (همه حالت‌ها)
+# ======================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# ======================================
+# ENVIRONMENT VARIABLES
+# ======================================
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ======================================
+# BACKEND (Node.js)
+# ======================================
+# Logs
+logs/
+*.log
+log/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite-journal
+
+# Uploads & Temp
+uploads/
+temp/
+tmp/
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Session & Cache
+.session/
+.cache/
+.parcel-cache/
+.next/
+.nuxt/
+.cache/
+
+# ======================================
+# FRONTEND (React/Vue/Angular)
+# ======================================
+# Build output
+build/
+dist/
+out/
+*.local
+
+# Testing
+coverage/
+.nyc_output/
+.cypress/
+cypress/videos/
+cypress/screenshots/
+
+# ======================================
+# OS & EDITOR FILES
+# ======================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# VS Code
+.vscode/
+*.code-workspace
+.vscode-test/
+
+# IntelliJ IDEA / WebStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Atom
+.atom/
+*.atom
+
+# Vim
+*.swp
+*.swo
+*.swn
+*.un~
+*.orig
+
+# ======================================
+# DOCKER
+# ======================================
+docker-compose.override.yml
+docker-compose.*.yml
+*.dockerignore
+.docker/
+Dockerfile.dev
+Dockerfile.local
+
+# ======================================
+# SECURITY & SECRETS
+# ======================================
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.csr
+.secrets/
+secrets/
+*.secret
+*.secrets
+.ssl/
+ssl/
+*.jks
+
+# ======================================
+# MISC
+# ======================================
+*.log
+*.tgz
+*.gz
+*.zip
+*.rar
+*.7z
+.DS_Store
+.ftpconfig
+.remote-sync.json
+*.sass-cache
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+.vercel
+.netlify
+.env.development
+.env.production
+.env.test
+
+# ======================================
+# TYPESCRIPT
+# ======================================
+*.tsbuildinfo
+*.ts.map
+*.js.map
+
+# ======================================
+# TEMP FILES
+# ======================================
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ======================================
+# SPECIFIC TO YOUR PROJECT
+# ======================================
+frontend-blog-app--node-mooudles/
+frontend-blog-app/node_modules/
+backend/node_modules/
+frontend/node_modules/
