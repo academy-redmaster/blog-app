@@ -14,7 +14,6 @@ const Navbar = () => {
 
   useEffect(() => {
     const handleClickOutside = (event) => {
-      // بستن سرچ وقتی خارج از کل نوار کلیک میشه
       if (navbarRef.current && !navbarRef.current.contains(event.target)) {
         setSearchShow(false);
       }
@@ -23,7 +22,6 @@ const Navbar = () => {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, []);
 
-  // Animation variants
   const navVariants = {
     hidden: { y: -20, opacity: 0 },
     visible: { 
@@ -98,7 +96,6 @@ const Navbar = () => {
     }
   };
 
-  // تابع toggle با قابلیت بستن
   const toggleSearch = () => {
     setSearchShow(prev => !prev);
   };
@@ -118,7 +115,7 @@ const Navbar = () => {
           whileTap={{ scale: 0.95 }}
           transition={{ type: "spring", stiffness: 400, damping: 10 }}
         >
-          <Link to="/" className="flex-shrink-0 block">
+          <Link to="/" className="shrink-0 block">
             <img src={logoImg} alt="logo" className="h-8 md:h-9 w-auto" />
           </Link>
         </motion.div>
